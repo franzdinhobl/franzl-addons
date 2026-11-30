@@ -1,3 +1,86 @@
+## 2.0.0
+
+**Die neue Franzl-App 2.0 braucht diese Version.** Was die App auf Home,
+Energie, Aktion und Geräte zeigt, kommt jetzt von mir: jede Gerätekarte mit
+ihrem Zustand und dem Grund dafür, auf Deutsch und Englisch. Die bisherige App
+läuft weiter; wo sie eine neue Frage nicht stellen kann, sage ich dir das
+einmal in einer Meldung.
+
+**Steuern erlauben, Gerät für Gerät.** Ein neu gefundenes Gerät beobachte ich
+nur, bis du mir das Steuern erlaubst. Was ich einschalte, schalte ich wieder
+ab, und was ich verstelle, gebe ich so zurück, wie ich es vorgefunden habe.
+Änderst du etwas von Hand am Gerät, gilt deine Änderung.
+
+**Wallbox neu.** „Offen“ startet das Laden sofort, den eigenen Knopf „Laden“
+gibt es nicht mehr. Ohne angestecktes Auto schicke ich deiner Wallbox keinen
+Befehl. Regelt deine Wallbox selbst mit einer eigenen Lade-Automatik, lese ich
+das aus und sage es dir.
+
+**Hauptsicherung und Netzbezug höchstens.** Beides trägst du in der App unter
+Mehr → Strom & Anlage → Netzanschluss ein. Mit diesen Werten plane und regle
+ich die Geräte, die ich steuern darf. Wird es knapp, warten zuerst meine
+eigenen Starts, dann nehme ich die Wallbox zurück, einen Verdichter zuletzt.
+Die Spitze rechne ich wie dein
+Zähler in Viertelstunden. Deinen Netzzähler prüfe ich dabei selbst: Steht er,
+misst er verkehrt herum oder an der falschen Stelle, sage ich das, statt mit
+seinen Werten weiterzurechnen.
+
+**Ein Planer, und „kein Plan“, wenn er nicht kann.** Ich plane nur noch mit
+einem Verfahren. Kann ich keinen Plan rechnen, steht das mit dem Grund da,
+statt eines Notplans.
+
+**Klimaanlagen.** Heizen und Kühlen mit Grenzen, die du bestätigst. Teilen
+sich mehrere Innengeräte ein Außengerät, schalte ich keines gegen die
+Richtung, die du an einem anderen eingestellt hast.
+
+**Wärmepumpe.** SG-Ready geht jetzt auch über zwei Schaltkontakte, ohne
+passende Marke. Sperrt dein Netzbetreiber die Wärmepumpe zeitweise, frage ich
+das beim Erlauben, und seine Sperre wird bei mir nie zum Anlaufbefehl. Einen
+Verdichter lasse ich mindestens 20 Minuten laufen, bevor ich ihn wieder
+ausschalte.
+
+**Bei negativem Einspeisepreis abregeln.** Kostet Einspeisen gerade Geld,
+kann ich deine Solaranlage auf null Einspeisung abregeln, vorerst bei
+Hoymiles-Wechselrichtern über OpenDTU. Danach bekommt sie ihr vorheriges
+Limit zurück.
+
+**Neue Nutzungsbedingungen.** Die App fragt beim Start einmal danach. Lehnt
+der Besitzer ab, beobachte ich nur noch: Der Hauptschalter geht aus, und ich
+spiele im Zuhause keine Updates ein.
+
+**Zuhause löschen und zurücksetzen.** Löscht der Besitzer das Zuhause in der
+App, steuere ich im Haus nichts mehr, sobald ich davon erfahre, und lösche
+frühestens einen Tag später die Daten dazu. Setzt du mich zurück, melde ich
+mich auch bei der Cloud ab.
+
+**Updates.** Auf Wunsch halte ich auch Erweiterungen aus HACS und die
+Firmware deiner Geräte aktuell, frühestens sieben Tage nach Erscheinen.
+
+**Befehlsprotokoll.** Ein Tipp, den ich nicht ausführe, steht jetzt auch im
+Protokoll. Es bleibt zwölf Monate auf deinem Gerät.
+
+**Der Hygienelauf entfällt.** Stell ihn bei Bedarf direkt an deinem Gerät
+ein. Lief er beim Update gerade, schalte ich ihn einmal ab bzw. gebe deinem
+Speicher den eingestellten Wert zurück. Hattest du ihn eingeschaltet, findest
+du dazu einmal eine Meldung in der App.
+
+**Antwortet meine Datenbank nicht, steht das im Protokoll.** Mit dem Grund,
+seit wann und wie voll der Speicher ist, einmal zu Beginn und dann stündlich.
+Liegt der Fehler bei mir und nicht bei der Datenbank, starte ich mich selbst
+neu, höchstens einmal in sechs Stunden.
+
+**Wird der Speicher knapp, melde ich mich.** Ist der Speicher deines Home
+Assistant fast voll, bekommst du eine Meldung, einmal, bis wieder genug Platz
+ist.
+
+**„Franzl meldet sich nicht“ nennt den letzten bekannten Stand.** War der
+Speicher zuletzt fast voll oder konnte ich meine Daten nicht lesen, steht das
+in der Meldung, mit dem, was zu tun ist.
+
+Dazu viele Fehlerbehebungen aus echten Häusern, und meine Bausteine sind auf
+dem neuesten Stand, darunter die Verbindung für den Fernzugriff (cloudflared
+2026.11.2).
+
 ## 1.12.1
 
 **„Laden“ startet dein Auto beim ersten Tipp.** Hatte ich dein Auto kurz

@@ -49,7 +49,7 @@ Das Gateway erkennt automatisch alle Geräte, die in Home Assistant eingerichtet
 
 ## So funktioniert's
 
-Das Franzl Gateway läuft lokal auf deinem Home Assistant — keine Cloud für die Steuerung nötig. Es liest die Messwerte deiner Geräte, berechnet den optimalen Energiefluss und steuert Batterie, Wallbox und Wärmepumpe, sobald du den Autopilot eingeschaltet hast. Ohne diese Freigabe bleibt es beim Messen und Planen; deine eigenen Sofort-Befehle und die Sicherheitsfunktionen laufen immer.
+Das Franzl Gateway läuft lokal auf deinem Home Assistant — keine Cloud für die Steuerung nötig. Es liest die Messwerte deiner Geräte, berechnet den optimalen Energiefluss und steuert Batterie, Wallbox und Wärmepumpe, sobald du den Autopilot eingeschaltet hast. Ohne diese Freigabe bleibt es beim Messen und Planen.
 
 Die App zeigt dir in Echtzeit:
 - Aktuelle Erzeugung, Verbrauch und Netzeinspeisung
