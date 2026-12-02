@@ -1,3 +1,13 @@
+## 2.0.2
+
+**Fahrzeuge aus dem VW-Konzern: keine falsche Aufgabe mehr.** Antwortet das
+Portal des Herstellers anders als erwartet, lege ich dort nichts an und bitte
+dich um nichts. Das liegt dann bei uns.
+
+**Wir erfahren es selbst.** Scheitert das Lesen eines Fahrzeugs länger als
+einen Tag, bekommen wir eine Nachricht. Übertragen wird dafür nur, dass ein
+Abruf scheitert und auf wessen Seite — keine Marke, kein Fahrzeug.
+
 ## 2.0.1
 
 **Fahrzeuge aus dem VW-Konzern: Ladestand kommt wieder.** VW hat sein
