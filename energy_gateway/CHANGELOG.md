@@ -1,3 +1,13 @@
+## 2.0.1
+
+**Fahrzeuge aus dem VW-Konzern: Ladestand kommt wieder.** VW hat sein
+Datenportal Mitte November auf eine neue Adresse verlegt. Ich habe noch die
+alte gefragt und dir fälschlich gemeldet, im Portal fehle die Datenabfrage.
+Du musst dort nichts neu anlegen.
+
+**Protokoll bleibt lesbar.** Ein Hinweis zur Sonnenprognose stand zweimal pro
+Minute im Protokoll. Er steht jetzt einmal da.
+
 ## 2.0.0
 
 **Die neue Franzl-App 2.0 braucht diese Version.** Was die App auf Home,
