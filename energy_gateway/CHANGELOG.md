@@ -1,3 +1,9 @@
+## 2.0.3
+
+**Weitere Heizung am Speicher: nur noch passende Anzeigen zur Auswahl.** Fragst
+du in der App nach einer weiteren Heizung, schlage ich keine Messwerte wie
+Temperatur oder Leistung mehr vor.
+
 ## 2.0.2
 
 **Fahrzeuge aus dem VW-Konzern: keine falsche Aufgabe mehr.** Antwortet das
