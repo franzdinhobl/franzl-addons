@@ -1,3 +1,46 @@
+## 2.1.1
+
+**Franzl Gateway ersetzt: das alte erfährt es sofort.** Zieht dein Zuhause auf
+ein neues Franzl Gateway um, fragt das alte gleich nach, sobald seine
+Verbindung nach außen abgewiesen wird, statt bis zum nächsten Abgleich zu
+warten. Danach steuert es nichts mehr.
+
+## 2.1.0
+
+**Netzzähler fällt aus: ich starte nichts Neues mit Sonne.** Liefert dein
+Netzzähler gerade keine Daten, weiß ich nicht, ob Überschuss da ist. Was ich
+gestartet habe, läuft noch bis zu fünf Minuten weiter, die Karte nennt die
+Uhrzeit. Danach warte ich, bis der Zähler wieder Daten liefert. Das gilt auch,
+wenn von zwei Zählern nur einer ausfällt.
+
+**Die genannte Minute stimmt.** Steht auf einer Karte „Läuft bis 14:32
+weiter“ oder „Kurze Pause bis 14:37“, schalte ich in genau dieser Minute.
+
+**Stromspeicher, dessen Wert stillsteht.** Sendet dein Stromspeicher über
+längere Zeit denselben Leistungswert, zeige ich „—“ mit dem letzten Stand und
+rechne ihn nicht mehr in Hausverbrauch und Tagessummen.
+
+**Netzanschluss mit Bezugsgrenze.** Unter Mehr → Netzanschluss stehen
+Hauptsicherung und Bezugsgrenze getrennt. Die Karten sagen, welche der beiden
+gerade bremst.
+
+**Franzl Gateway ersetzt.** Zieht dein Zuhause auf ein neues Franzl Gateway
+um, steuert das alte nichts mehr, auch nach einem Neustart oder Update. Die
+App sagt, was passiert ist.
+
+**Befehle, die spät ankommen.** Meldet ein Gerät erst nach einiger Zeit, dass
+es geschaltet hat, gilt das nicht mehr als „nicht angenommen“.
+
+**Nutzungsdaten nur mit deiner Einwilligung.** Nutzungsereignisse älterer
+App-Versionen speichere ich nur noch, wenn deine Einwilligung bei mir belegt
+ist. Widerrufst du, lösche ich sie sofort.
+
+**Viele Korrekturen aus einer Gesamtprüfung.** Unter anderem: ein gelöschtes
+Gerät hinterlässt nichts Gelerntes, eine gescheiterte Wiederherstellung
+hinterlässt keine halbe Datenbank, hängende Planungs- und Mess-Schleifen
+starten von selbst neu, Zugangsdaten stehen in keiner Adresse und keiner
+Prozessliste mehr.
+
 ## 2.0.3
 
 **Weitere Heizung am Speicher: nur noch passende Anzeigen zur Auswahl.** Fragst

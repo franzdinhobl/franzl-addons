@@ -2,7 +2,7 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration
 name: "Franzl Gateway"
 description: "Franzl Energie-Management — Optimiert PV, Batterie, Wallbox, Wärmepumpe"
-version: "2.0.3"
+version: "2.1.1"
 slug: "energy_gateway"
 url: "https://github.com/franzdinhobl/franzl-addons"
 # Prebuilt image: Home Assistant PULLS this from ghcr.io instead of building the
@@ -35,10 +35,6 @@ hassio_role: manager
 # as PID 1. With init:true Docker inserts its own init as PID 1 and s6 aborts
 # with "s6-overlay-suexec: fatal: can only run as pid 1".
 init: false
-map:
-  - config:rw
-  - share:rw
-  - addon_config:rw
 ports:
   8099/tcp: 8099
 ports_description:
