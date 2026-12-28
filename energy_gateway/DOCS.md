@@ -24,9 +24,8 @@ und keine DB-Konfiguration nötig.
 5. Lade die **Franzl App** aus dem App Store / Play Store
 6. Erstelle einen Account und gib den Aktivierungscode ein
 7. Die App erkennt automatisch deine Geräte
-8. Zum Schluss den **Autopilot einschalten** (Mehr → Optimierung). Bis dahin
-   misst und plant Franzl nur, geschaltet wird nichts — Entdecken ist ein
-   Inventar, kein Steuer-Auftrag.
+8. Zum Schluss **je Gerät erlauben**, dass Franzl es steuert. Bis dahin misst
+   und plant Franzl nur, geschaltet wird nichts.
 
 ## Konfiguration
 
@@ -49,7 +48,7 @@ Das Gateway erkennt automatisch alle Geräte, die in Home Assistant eingerichtet
 
 ## So funktioniert's
 
-Das Franzl Gateway läuft lokal auf deinem Home Assistant — keine Cloud für die Steuerung nötig. Es liest die Messwerte deiner Geräte, berechnet den optimalen Energiefluss und steuert Batterie, Wallbox und Wärmepumpe, sobald du den Autopilot eingeschaltet hast. Ohne diese Freigabe bleibt es beim Messen und Planen.
+Das Franzl Gateway läuft lokal auf deinem Home Assistant — keine Cloud für die Steuerung nötig. Es liest die Messwerte deiner Geräte, berechnet den optimalen Energiefluss und steuert die Geräte, für die du es in der App erlaubt hast. Ohne diese Erlaubnis bleibt es beim Messen und Planen.
 
 Die App zeigt dir in Echtzeit:
 - Aktuelle Erzeugung, Verbrauch und Netzeinspeisung
@@ -109,6 +108,12 @@ Datenbank beim ersten Start selbst wieder her.
 
 Bei einer **externen Datenbank** (`db_url` gesetzt) sichert das Add-on nichts —
 dann liegt die Datensicherung beim externen Datenbankserver.
+
+## Updates
+
+Unter **Mehr → Software & Updates** gibt es getrennte Schalter für Franzl selbst
+und für Home Assistant. Franzl aktualisiert Home Assistant nur, wenn du das dort
+eingeschaltet hast, und dann nachts im eingestellten Zeitfenster.
 
 ## Fehlerbehebung
 

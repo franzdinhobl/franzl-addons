@@ -1,3 +1,29 @@
+## 2.1.2
+
+**Speicherleistung und Hausverbrauch bleiben sichtbar.** Bei manchen Anlagen
+fehlten diese Werte seit 2.1 stundenlang, obwohl alle Geräte gesendet haben.
+Der Fehler ist behoben.
+
+**Tage mit Messlücken sind gekennzeichnet.** Fehlt an einem Tag ein Teil der
+Messung, steht das dabei, und der Tag verfälscht keine Vergleiche mehr.
+
+**Neue Preise gelten ab dem Eintragen.** Trägst du einen neuen Einspeisepreis
+oder eine neue Grundgebühr ein, bleiben vergangene Tage bei ihrem alten Preis.
+
+**Pflegeladung des Stromspeichers.** Lädt ein Fronius-Speicher von sich aus zur
+Kalibrierung aus dem Netz, zeige ich „Pflegeladung läuft“.
+
+**Schutz und Regelung.** Der Schutz der Hauptsicherung rechnet eine Wallbox
+mit, deren Werte gerade nicht lesbar sind. Rundet ein Gerät den eingestellten
+Wert, halte ich das nicht mehr für eine Änderung von Hand. Eine verstellte
+Systemuhr bringt Laufzeiten und Pausen nicht mehr durcheinander.
+
+**Stabiler im Dauerbetrieb.** Abgebrochene Anfragen der App laufen nicht mehr im
+Hintergrund weiter, und ein Fehlstart wiederholt sich nur noch mit Pausen.
+
+**Absturzberichte.** Endet Franzl oder das ganze System unerwartet, kann ich
+das beim nächsten Start melden, wenn du der Übermittlung zugestimmt hast.
+
 ## 2.1.1
 
 **Franzl Gateway ersetzt: das alte erfährt es sofort.** Zieht dein Zuhause auf

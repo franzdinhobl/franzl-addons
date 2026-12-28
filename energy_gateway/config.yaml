@@ -2,7 +2,7 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration
 name: "Franzl Gateway"
 description: "Franzl Energie-Management — Optimiert PV, Batterie, Wallbox, Wärmepumpe"
-version: "2.1.1"
+version: "2.1.2"
 slug: "energy_gateway"
 url: "https://github.com/franzdinhobl/franzl-addons"
 # Prebuilt image: Home Assistant PULLS this from ghcr.io instead of building the
@@ -82,10 +82,17 @@ startup: "application"
 # box_token / tunnel_token stay IN backups deliberately: restore-continuity,
 # blast radius is exactly one household, and a box replace rotates both.
 backup: hot
+# Seconds until Docker kills the container on a stop: the tunnel may take ten
+# to say goodbye, and PostgreSQL comes after it. The default of 10 cut it off.
+timeout: 60
 backup_pre: /usr/local/bin/backup-pre.sh
 backup_post: /usr/local/bin/backup-post.sh
 backup_exclude:
   - "postgres/**"
+  - "postgres.new/**"
+  - "postgres.broken.*"
+  - "postgres.broken.*/**"
+  - "backup/*.tmp"
   - "backups/**"
   - "firebase-credentials.json"
 ingress: true
