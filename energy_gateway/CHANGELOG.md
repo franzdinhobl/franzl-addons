@@ -1,3 +1,19 @@
+## 2.1.4
+
+**VW, Audi, Škoda, SEAT, Cupra und Bentley.** VW hat am 28. Dezember die
+Anmeldung umgestellt, seitdem kam kein neuer Ladestand mehr. Ich melde mich jetzt
+auf dem neuen Weg an.
+
+**Geräte werden richtig erkannt.** Beim Hinzufügen ordne ich Sonne, Stromspeicher,
+Netz und Verbrauch bei vielen Marken jetzt richtig zu. Zeigt ein schon
+eingerichtetes Gerät falsche Werte, füg es einmal neu hinzu.
+
+**SolarEdge mit Stromspeicher.** Lädt der Speicher aus der Sonne, zählt das jetzt
+zum Solarstrom. Das gilt auch für Anlagen, die schon eingerichtet sind.
+
+**Laden stoppen.** Start und Stopp funktionieren jetzt auch an Wallboxen, die in
+Home Assistant keinen Schalter zum Ein- und Ausschalten haben.
+
 ## 2.1.3
 
 **Schont den Rechner, auf dem ich laufe.** Bleibe ich einmal hängen, häufen sich
