@@ -1,3 +1,28 @@
+## 2.1.3
+
+**Schont den Rechner, auf dem ich laufe.** Bleibe ich einmal hängen, häufen sich
+keine Prüfungen mehr im Speicher an. Home Assistant startet mich in diesem Fall
+von selbst neu; den Schalter dafür (Watchdog) schalte ich einmal ein, danach
+gehört er dir.
+
+**Hauptsicherung und Bezugsgrenze.** Leistung aus dem Stromspeicher zähle ich nur
+noch, solange sie wirklich kommt. Auch eine Ladesteckdose auf „Offen“ und eine
+Wärmepumpe, die nur an oder aus kann, machen jetzt Platz. Fällt Home Assistant
+aus, rechne ich den letzten bekannten Verbrauch deiner Geräte weiter mit.
+
+**Weniger Schalten.** Wärmepumpe, Steckdosen, Filterpumpe und Heizstufen warten an
+der Grenze ihre Pause ab. Lädt dein Auto auf der kleinsten Stufe, bricht eine
+kurze Lücke am Netzzähler das Laden nicht mehr ab.
+
+**Poolheizung.** Zieht die Pumpe keinen Strom, wartet die Heizung von Versuch zu
+Versuch länger.
+
+**Klimaanlage.** Fehlt die Raumtemperatur länger als eine Viertelstunde, schalte
+ich einen Lauf, den ich gestartet habe, wieder ab.
+
+**Schneller bei langsamem Home Assistant.** Die App zeigt deine Geräte sofort,
+fehlende Werte kommen nach. Lange Berichte öffnen schneller.
+
 ## 2.1.2
 
 **Speicherleistung und Hausverbrauch bleiben sichtbar.** Bei manchen Anlagen
