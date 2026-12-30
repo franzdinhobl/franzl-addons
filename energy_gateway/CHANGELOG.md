@@ -1,3 +1,12 @@
+## 2.1.5
+
+**Ladestand beim Laden.** Bei VW, Audi, Škoda, SEAT, Cupra und Bentley bleibt der
+Ladestand jetzt während des ganzen Ladens sichtbar. Bisher galt er nach einer
+knappen Stunde oft als unbekannt.
+
+**Auto steht länger.** Fährt und lädt dein Auto ein paar Tage nicht, melde ich das
+nicht mehr als Störung.
+
 ## 2.1.4
 
 **VW, Audi, Škoda, SEAT, Cupra und Bentley.** VW hat am 28. Dezember die
