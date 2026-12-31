@@ -1,3 +1,9 @@
+## 2.1.6
+
+**Wallbox nicht erreichbar.** Bevor ich dir das melde, frage ich die Wallbox noch
+einmal ab. Ist sie inzwischen wieder da, kommt keine Mitteilung mehr. Lädt dein Auto
+gerade, melde ich mich weiter sofort.
+
 ## 2.1.5
 
 **Ladestand beim Laden.** Bei VW, Audi, Škoda, SEAT, Cupra und Bentley bleibt der
